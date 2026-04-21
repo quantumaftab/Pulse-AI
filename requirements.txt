@@ -1,0 +1,8 @@
+flask
+flask-cors
+scikit-learn>=1.4
+pandas
+joblib
+numpy
+imbalanced-learn
+optuna
